@@ -52,5 +52,7 @@ Paths below are relative to the **repository root**. The user expressly approved
 | `week-02-submission/evidence/compose-dependencies.txt` | Recorded dependency and method signature evidence. |
 | `week-02-submission/evidence/startup-after-fix.txt` | Historical build/install/startup results, redacted. |
 | `week-02-submission/evidence/audit-checks.txt` | Device availability, host checks, manifest/rules, APK hash, CLI stats. |
+| `week-02-submission/evidence/Screenshots/` | Nine cropped replica captures, with record text and entered queries masked where visible. |
+| `week-02-submission/evidence/Ref_Screenshots/` | Five cropped and redacted reference captures. |
 
-The local snapshot includes the Android source/resources, tests, wrapper and Gradle files; the existing `ai-assisted-android-development-main/.gitattributes` for wrapper line endings and binary assets; `AGENTS.md`; `PRD_SPEC_Diary_v2.md`; the root skill template and completed `.opencode/skills/review-acceptance-criteria/SKILL.md`; and this folder. Unrelated workshop files, the generated APK, private app data and raw session exports are excluded.
+The submission includes the Android source/resources, tests, wrapper and Gradle files; the existing `ai-assisted-android-development-main/.gitattributes` for wrapper line endings and binary assets; `AGENTS.md`; `PRD_SPEC_Diary_v2.md`; the root skill template and completed `.opencode/skills/review-acceptance-criteria/SKILL.md`; and this folder. Unrelated workshop files, raw screenshots, the generated APK, private app data and raw session exports are excluded.

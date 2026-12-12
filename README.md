@@ -63,23 +63,34 @@ An earlier APK crashed at launch with `NoSuchMethodError` for `FlowRow`: Compose
 ## Known limitations
 
 - Offline operation, display settings after restart, and several edge cases remain unverified on a device.
-- Original reference screenshots and equivalent-input runs were unavailable. Matching labels do not establish exact visual or behavioral equivalence.
+- The screenshots show differences in color, control placement, and editor layout. Equivalent-input behavioral comparison remains unverified.
 - Common Persian/Arabic normalization passed the reported acceptance check, but the rare supplementary mark `U+10EFC` was not removed in a host-side check.
 - Active filters can hide a newly saved memory. A fresh process opens the list without restoring an unsaved draft.
 - The Compose compile/runtime version difference and the AGP compatibility warning for compile SDK 37 remain.
+
+## Screenshots
+
+| View | Replica | Reference |
+|---|---|---|
+| Light diary list | [Replica](week-02-submission/evidence/Screenshots/replica-list-light.png) | [Reference](week-02-submission/evidence/Ref_Screenshots/reference-list-light.png) |
+| Dark diary list | [Replica](week-02-submission/evidence/Screenshots/replica-list-dark.png) | [Reference](week-02-submission/evidence/Ref_Screenshots/reference-list-dark.png) |
+| Edit memory | [Replica](week-02-submission/evidence/Screenshots/replica-edit.png) | [Reference](week-02-submission/evidence/Ref_Screenshots/reference-edit.png) |
+| Required-field feedback | [Replica](week-02-submission/evidence/Screenshots/replica-validation.png) | Not supplied |
+
+See all [replica captures](week-02-submission/evidence/Screenshots/) and [reference captures](week-02-submission/evidence/Ref_Screenshots/). The submitted copies omit phone status bars and redact record details and entered queries.
 
 ## Submission documents
 
 | Document | Contents |
 |---|---|
-| [Submission checklist](week-02-submission/SUBMISSION_CHECKLIST.md) | Instructor requirements, missing screenshots, and remaining tests |
+| [Submission checklist](week-02-submission/SUBMISSION_CHECKLIST.md) | Instructor requirements, screenshot coverage, and remaining tests |
 | [Submission overview](week-02-submission/README.md) | Build context and verified local APK checksum |
 | [PRD and specification](week-02-submission/PRD_SPEC.md) | Requirements, source trace, and evidence boundaries |
 | [Implementation plan](week-02-submission/IMPLEMENTATION_PLAN.md) | Approved steps and execution record |
 | [Agent Usage Log](week-02-submission/AgentUsageLog.md) | Prompts, decisions, tool use, and results |
 | [Skill Warm-Up](week-02-submission/SKILL.md) | Completed skill and actual warm-up response |
 | [Test report](week-02-submission/TEST_REPORT.md) | All 30 acceptance criteria and 35 edge cases |
-| [Reference comparison](week-02-submission/REFERENCE_COMPARISON.md) | Observed matches and unknown behavior |
+| [Reference comparison](week-02-submission/REFERENCE_COMPARISON.md) | Screenshot-based similarities, differences, and evidence limits |
 | [RePPIT fix report](week-02-submission/FIX_REPORT.md) | Crash diagnosis, correction, and verification |
 | [Changed files](week-02-submission/CHANGED_FILES.md) | Source and submission file inventory |
 | [Verification evidence](week-02-submission/evidence/) | Sanitized build, runtime, and diagnostic outputs |

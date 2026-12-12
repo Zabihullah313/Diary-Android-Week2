@@ -27,7 +27,7 @@ Local APK, relative to the Gradle root: `app/build/outputs/apk/debug/app-debug.a
 - The agent verified corrected startup. Separately, the user reported **19 passes** on a physical phone, including invalid input and memory persistence across restart. Eleven criteria remain unverified, including offline use and display-setting persistence. See [TEST_REPORT.md](TEST_REPORT.md).
 - Debug compile/runtime Compose Foundation versions still differ. The crash-producing API was removed; see [FIX_REPORT.md](FIX_REPORT.md). Gradle also emits SDK compatibility and SDK XML warnings.
 - Current search removes common Arabic marks but missed U+10EFC in a host check. An active search or mood filter can hide a newly saved record. Unsaved drafts survive ordinary Activity recreation through the ViewModel, not process death.
-- Only the reference observations transcribed in the PRD were available for this audit. No original screenshots or direct reference comparison were available.
+- The [final visual comparison](REFERENCE_COMPARISON.md) includes redacted reference and replica screenshots. Equivalent-input behavioral comparison remains unverified.
 - The outer workspace is the local repository root; the first snapshot records the completed project. There is no pre-implementation Git baseline. See [CHANGED_FILES.md](CHANGED_FILES.md).
 
 Start with [SUBMISSION_CHECKLIST.md](SUBMISSION_CHECKLIST.md) for the deliverables and remaining blockers.

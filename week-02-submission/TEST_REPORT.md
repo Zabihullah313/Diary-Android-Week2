@@ -8,7 +8,7 @@
 | Original startup before fix | FAIL (user-reported) | `NoSuchMethodError` for `FlowRow`. [Supplied Logcat excerpt](evidence/reported-flowrow-logcat.txt) |
 | Earlier corrected build on physical device | PASS (startup only) | Replacement install succeeded; cold launch took 981 ms; app stayed resumed with the same PID after 10s; no fresh crash entry. [Historical command output](evidence/startup-after-fix.txt) |
 | Phase 1 agent feature run | BLOCKED | ADB reported zero authorized devices during that audit. [Audit output](evidence/audit-checks.txt) |
-| Phase 2 physical-phone acceptance | 19 PASS; 11 UNVERIFIED | The user reported the results below. The agent did not run these tests or receive case-by-case inputs, screenshots, device identifiers, or a separate log. |
+| Phase 2 physical-phone acceptance | 19 PASS; 11 UNVERIFIED | User-reported outcomes; the agent did not run these tests. No case-by-case execution log was supplied. See the later [screenshot review](#screenshot-evidence) for visible states. |
 | Built Persian text helper on host | PASS, narrow sample | String/int digits, common Arabic variants, trim, Latin case, blank input and Persian date shape passed. [Host output and inputs](evidence/audit-checks.txt) |
 | Supplementary Arabic diacritic in helper | FAIL, host | Expected `a` + U+10EFC + `b` to normalize to `ab`; equality returned false. No Android search result was observed. [Host output](evidence/audit-checks.txt) |
 | Network permission and backup-rule structure | PASS, static | Packaged manifest had no `INTERNET` permission and referenced both rules. All four expected paths appeared in legacy, cloud and transfer exclusions. Backup transport was not run. [Audit output](evidence/audit-checks.txt) |
@@ -92,6 +92,17 @@ The user's report: **AC-01, AC-05–07, AC-08, AC-09–10, AC-11–12, AC-13, AC
 | EC-34 | Activity recreation retains screen/form where supported | Implemented | UNVERIFIED | Activity ViewModel supports ordinary rotation; fresh processes open the list. No recreation run reported. |
 | EC-35 | Equal timestamps retain deterministic order | Implemented | UNVERIFIED | Stable sort and persisted insertion order inspected; no equal-time fixture executed. |
 
+## Screenshot evidence
+
+The user supplied these captures after reporting the phone results. This review adds visual evidence only; it does not change any acceptance outcome.
+
+| Captured state | Relevant criteria and limits |
+|---|---|
+| [Light list](evidence/Screenshots/replica-list-light.png), [dark list](evidence/Screenshots/replica-list-dark.png), [large cards](evidence/Screenshots/replica-list-large.png) | RTL heading, visible count, cards, and display choices (AC-01, AC-03, AC-24–26). Some card fields are redacted; the captures do not show restart persistence. |
+| [Blank Add form](evidence/Screenshots/replica-add.png) and [Edit form](evidence/Screenshots/replica-edit.png) | Blank fields, Normal mood and favorite off are visible in Add. The editor shows both Save controls and the mood/favorite UI (AC-04, AC-09–11, AC-14). Opening the form, prefill fidelity, and Save parity are not replayed by these captures. |
+| [Required-field errors](evidence/Screenshots/replica-validation.png) and [unsaved-changes dialog](evidence/Screenshots/replica-unsaved.png) | One frame shows both required-field errors; another shows the Stay and Discard actions (AC-05–07, AC-13, EC-03). The original input, separate invalid cases, and dialog actions are not documented by these frames. |
+| [Search results](evidence/Screenshots/replica-search.png) and [Happy mood filter](evidence/Screenshots/replica-mood-filter.png) | Search and mood-filter states with visible counts (AC-19–24). These are separate captures; they do not prove combined filtering, normalization, or a no-results transition. |
+
 ## Remaining manual checks
 
 Use an authorized phone and synthetic items only. On any device with personal memories, search a unique prefix before opening cards or capturing evidence. Do not clear storage, bulk-export, restore over personal data, or display unfiltered cards in submission screenshots. Use a disposable device/profile for first-launch, fault and bulk fixtures. Delete is out of scope; synthetic saves remain unless a separate disposable environment is used.
@@ -101,4 +112,4 @@ Use an authorized phone and synthetic items only. On any device with personal me
 3. **Offline and settings (AC-16–18):** Exercise the core flow with airplane mode and Wi-Fi off; independently check Dark and Large after restart. Restore original phone settings.
 4. **Robustness (AC-28–30):** Verify long multiline and mixed-direction round trips. Use an isolated synthetic store for write/read failure, bulk data, equal timestamps, backup/restore, and direct UUID checks.
 
-The minimum of five testable criteria with reported passes, including invalid input, is met by the user's manual evidence. Offline, the other unverified criteria, and direct reference comparison remain open.
+The minimum of five testable criteria with reported passes, including invalid input, is met by the user's manual evidence. Offline, the other unverified criteria, and equivalent-input behavioral comparison with the reference remain open.
