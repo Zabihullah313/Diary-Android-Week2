@@ -19,6 +19,7 @@
 | Targeted correction | User supplied `NoSuchMethodError` for `FlowRow` at `DiaryListScreen.kt:218`, directed a bounded source fix; explicitly approved ADB replacement install after the build. | Compared resolved dependencies and bytecode signatures, changed two UI files, built and installed with `-r`, then measured one successful cold startup. [FIX_REPORT.md](FIX_REPORT.md) |
 | Submission Phase 1 | Review the implementation and prepare a submission package. | User approved the folder. The agent ran Gradle, host helper and backup declaration checks. ADB found no authorized device. |
 | Submission Phase 2 | “Treat these as user-reported manual test results, not agent-executed automated tests.” User approved document finalization and a local initial commit, reserving remote publication. | Recorded 19 user-reported phone passes and 11 unverified criteria in [TEST_REPORT.md](TEST_REPORT.md). No new agent feature tests or production source changes. The existing APK was inspected without rebuilding or reinstalling. |
+| Submission polish | User reported pushing the completed project to GitHub and approved a documentation-only local commit. | Inspected the repository, indexed submission documents in the [root README](../README.md), and updated the evidence checklist. The configured origin matched the supplied repository, and the local upstream ref matched the initial commit before these edits. No new app test or push. |
 
 ## SDK and verification commands
 

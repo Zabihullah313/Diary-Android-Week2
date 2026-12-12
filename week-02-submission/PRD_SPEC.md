@@ -4,7 +4,7 @@ Baseline: [`PRD_SPEC_Diary_v2.md`](../PRD_SPEC_Diary_v2.md). The baseline retain
 
 ## Scope and evidence
 
-**Goal:** A Persian RTL diary in the existing `ExpenseTrackerStarter` module. Users can create, view, edit, search, filter and mark memories offline. Saved records and display preferences survive app restarts.
+**Goal:** A Persian RTL diary in the existing `ExpenseTrackerStarter` module for creating, viewing, editing, searching, filtering and marking memories. The specification requires offline operation and restart persistence for records and display preferences. The user reported that records survive restart; offline use and display-preference restoration remain unverified.
 
 **Reference observations (baseline §3):** Persian title and subtitle; list cards showing title, date/time, text, mood, star and marked label; search, size, mood and theme controls; count and add action. The editor observation includes title/body fields, three mood choices, a marked toggle, Back, and two Save actions. The baseline describes light and dark screenshots. Those screenshots were not available as independent artifacts for this audit.
 

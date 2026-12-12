@@ -1,6 +1,6 @@
 # Changed files and provenance
 
-The Gradle root is `ai-assisted-android-development-main/week-01/ExpenseTrackerStarter/`, relative to the repository root. In the first two tables, paths are **relative to that Gradle root**. File presence was checked against the project and the session edit record. No Git repository existed before finalization. The initial local snapshot captures the completed project; it does not reconstruct starter or intermediate commits.
+The Gradle root is `ai-assisted-android-development-main/week-01/ExpenseTrackerStarter/`, relative to the repository root. In the first two tables, paths are **relative to that Gradle root**. File presence was checked against the project and the session edit record. The [initial commit](https://github.com/Zabihullah313/Diary-Android-Week2/commit/4d0f8b583c2dca567d7ec40e080e1a6789f2ce0c) captures the completed project; there is no Git baseline for the starter or intermediate phases.
 
 ## Added application source
 
@@ -35,6 +35,7 @@ Paths below are relative to the **repository root**. The user expressly approved
 
 | Path | Purpose |
 |---|---|
+| `README.md` | Repository landing page; project, setup, results, limitations, and submission links. |
 | `.gitignore` | Scope the outer repository to the Diary starter, submission, instructions and skills; exclude local/generated/private material. |
 | `week-02-submission/PRD_SPEC.md` | Scope, decisions, 33 FRs, 14 NFRs, 30 AC IDs and evidence distinctions. |
 | `week-02-submission/IMPLEMENTATION_PLAN.md` | Actual sequence, approvals, builds and bounded follow-up proposal. |

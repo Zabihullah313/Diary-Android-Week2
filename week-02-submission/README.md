@@ -1,6 +1,6 @@
 # دفتر خاطرات — Week 2 submission
 
-Persian, right-to-left diary replica for Modern Software Engineering for Android. The implemented flow lists, creates, edits, searches, filters, and marks local memories. It includes three moods, persistent Light/Dark and Small/Large settings, two equivalent Save actions, required-field feedback, and an unsaved-changes dialog. Deletion, accounts, remote sync, and export are out of scope.
+Persian, right-to-left diary replica for Modern Software Engineering for Android. For features, architecture, and installation, see the [repository README](../README.md). This page records the workshop build environment and the local APK fingerprint.
 
 ## Project and build
 
