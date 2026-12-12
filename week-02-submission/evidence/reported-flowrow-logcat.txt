@@ -1,0 +1,10 @@
+Source: Logcat excerpt supplied by the user in the Phase 5 crash report.
+The original raw pre-fix log buffer or full stack trace was not available.
+
+java.lang.NoSuchMethodError:
+No static method FlowRow in
+androidx.compose.foundation.layout.FlowLayoutKt
+
+Crash location supplied in the same report:
+DiaryListScreen.kt:218
+DisplaySettings()

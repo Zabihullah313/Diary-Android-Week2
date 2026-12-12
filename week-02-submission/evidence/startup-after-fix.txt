@@ -1,0 +1,23 @@
+Source: actual tool outputs from the earlier Phase 5 correction, not a new device run.
+Command excerpts omit the device selector/serial. Activity-record IDs and process IDs are omitted from this submission copy.
+
+Command: .\gradlew.bat :app:assembleDebug
+Environment: ANDROID_HOME and ANDROID_SDK_ROOT pointed to the same installed SDK.
+Result excerpt:
+BUILD SUCCESSFUL in 5s
+35 actionable tasks: 4 executed, 31 up-to-date
+
+Command after explicit user approval: adb install -r .\app\build\outputs\apk\debug\app-debug.apk
+Performing Streamed Install
+Success
+
+Command: adb shell am start -W -n com.example.expensetracker/.MainActivity
+Starting: Intent { cmp=com.example.expensetracker/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.example.expensetracker/.MainActivity
+TotalTime: 981
+WaitTime: 989
+Complete
+
+Observation summary: pidof returned the same app PID at launch and after ten seconds. The activity dump showed MainActivity resumed. The fresh crash buffer, filtered from the start-of-run timestamp using logcat -b crash -d -T, had no entries. No uninstall or app-data-clear command ran. This was a startup smoke test, not a feature or visual test.

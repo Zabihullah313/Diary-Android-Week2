@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Sample backup rules file; uncomment and customize as necessary.
+   See https://developer.android.com/guide/topics/data/autobackup
+   for details.
+   These rules apply to Android 11 (API 30) and below.
+   See https://developer.android.com/about/versions/12/backup-restore
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="diary_memories.xml" />
+    <exclude domain="sharedpref" path="diary_memories.xml.bak" />
+    <exclude domain="sharedpref" path="diary_preferences.xml" />
+    <exclude domain="sharedpref" path="diary_preferences.xml.bak" />
+    <!--
+   <include domain="sharedpref" path="."/>
+   <exclude domain="sharedpref" path="device.xml"/>
+-->
+</full-backup-content>

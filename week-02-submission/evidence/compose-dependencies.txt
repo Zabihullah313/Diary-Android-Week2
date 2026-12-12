@@ -1,0 +1,18 @@
+Source: actual historical Phase 5 Gradle dependencyInsight and cached library javap output.
+
+.\gradlew.bat :app:dependencyInsight --configuration debugCompileClasspath --dependency androidx.compose.foundation:foundation-layout
+Compile excerpt:
+androidx.compose.foundation:foundation-layout:1.7.0
+androidx.compose.foundation:foundation-layout-android:1.7.0
+
+.\gradlew.bat :app:dependencyInsight --configuration debugRuntimeClasspath --dependency androidx.compose.foundation:foundation-layout
+Runtime excerpt:
+androidx.compose.foundation:foundation-layout:1.7.0 -> 1.9.2
+androidx.compose.foundation:foundation-layout-android:1.7.0 -> 1.9.2
+
+javap contract excerpt: parameters only; generic types and compiler masks omitted here.
+1.7.0: FlowRow begins with Modifier, Arrangement.Horizontal, Arrangement.Vertical, int, int, FlowRowOverflow.
+1.9.2: both displayed FlowRow overloads have Alignment.Vertical after Arrangement.Vertical, before the two int arguments.
+Foundation 1.7.0 and 1.9.2 both expose LazyListState.requestScrollToItem(int, int).
+
+Current audit source search for FlowRow, FlowColumn and ExperimentalLayoutApi under app/src/main: No matches found.

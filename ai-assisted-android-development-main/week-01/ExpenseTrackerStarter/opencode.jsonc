@@ -1,0 +1,16 @@
+{
+  // Week 1 workshop: OpenCode permissions for the first, read-only interaction with this project.
+  // These rules are enforced by OpenCode itself; the prompt text alone would not be a security boundary.
+  "$schema": "https://opencode.ai/config.json",
+  "permissions": [
+    // Never edit, write or patch project files during the Week 1 inspection.
+         { "action": "edit", "resource": "*", "effect": "ask" },
+    // Every shell command (including Gradle) needs your explicit approval. A shell command could still change
+    // files, so read each command before you approve it.
+    { "action": "shell", "resource": "*", "effect": "ask" },
+    // Stay inside the project folder.
+    { "action": "external_directory", "resource": "*", "effect": "deny" },
+    // Never read the machine-specific SDK path file.
+    { "action": "read", "resource": "*local.properties", "effect": "deny" }
+  ]
+}

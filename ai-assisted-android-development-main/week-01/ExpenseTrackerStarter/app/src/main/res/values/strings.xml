@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">دفتر خاطرات</string>
+    <string name="diary_subtitle">خاطره‌های روزانه</string>
+    <string name="diary_memory_count">%1$s خاطره</string>
+    <string name="diary_search">جستجو در عنوان یا متن</string>
+    <string name="diary_clear_search">پاک کردن جستجو</string>
+    <string name="diary_mood">حال و هوا</string>
+    <string name="diary_mood_filter">فیلتر بر اساس حال و هوا</string>
+    <string name="diary_all_moods">همه حال‌ها</string>
+    <string name="diary_mood_sad">ناراحت</string>
+    <string name="diary_mood_normal">معمولی</string>
+    <string name="diary_mood_happy">شاد</string>
+    <string name="diary_size_small">اندازه: کوچک</string>
+    <string name="diary_size_large">اندازه: بزرگ</string>
+    <string name="diary_change_display_size">تغییر اندازهٔ نمایش خاطره‌ها</string>
+    <string name="diary_theme_light">روشن</string>
+    <string name="diary_theme_dark">تیره</string>
+    <string name="diary_change_theme">تغییر پوستهٔ نمایش</string>
+
+    <string name="diary_add_memory">افزودن خاطره</string>
+    <string name="diary_edit_memory">ویرایش خاطره</string>
+    <string name="diary_edit_memory_description">ویرایش خاطره: %1$s</string>
+    <string name="diary_back">بازگشت</string>
+    <string name="diary_save">ذخیره</string>
+    <string name="diary_save_memory">ذخیره خاطره</string>
+    <string name="diary_saving">در حال ذخیره خاطره</string>
+    <string name="diary_memory_details">جزئیات خاطره</string>
+    <string name="diary_title">عنوان</string>
+    <string name="diary_body">متن خاطره</string>
+    <string name="diary_favorite">نشان‌دار</string>
+    <string name="diary_favorite_help">خاطره را نشان‌دار کنید تا بعداً سریع‌تر آن را پیدا کنید.</string>
+    <string name="diary_mark_favorite">نشان‌دار کردن خاطره</string>
+    <string name="diary_unmark_favorite">برداشتن نشان خاطره</string>
+
+    <string name="diary_empty">هنوز خاطره‌ای ثبت نکرده‌اید</string>
+    <string name="diary_no_results">خاطره‌ای پیدا نشد</string>
+    <string name="diary_title_required">عنوان را وارد کنید</string>
+    <string name="diary_body_required">متن خاطره را وارد کنید</string>
+    <string name="diary_save_error">ذخیره خاطره انجام نشد. دوباره تلاش کنید</string>
+    <string name="diary_read_error">خواندن خاطره‌ها انجام نشد</string>
+    <string name="diary_unsaved_title">تغییرات ذخیره نشده</string>
+    <string name="diary_unsaved_message">از خروج بدون ذخیره تغییرات مطمئن هستید؟</string>
+    <string name="diary_stay">ماندن</string>
+    <string name="diary_leave">خروج</string>
+</resources>

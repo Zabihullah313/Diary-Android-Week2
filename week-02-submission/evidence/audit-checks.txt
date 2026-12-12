@@ -1,0 +1,51 @@
+Source: actual audit tool outputs. No app data, device serial, or account-level identifiers were collected.
+
+ADB connection, initial check (excerpts from get-state and pm path):
+error: no devices/emulators found
+adb.exe: no devices/emulators found
+Exit code: 1
+
+ADB connection, authorized device count from `adb devices`:
+ADB authorized device count: 0
+
+Git check: git status --short --branch
+fatal: not a git repository (or any of the parent directories): .git
+Exit code: 1
+
+Audit of the newly built project APK and packaged manifest:
+APK bytes: 11112258
+APK SHA256: 9C606A2EBD94C5F6168011D9F14353FA5ED5EB822439BD4F0C586356E9C76BA4
+Packaged manifest INTERNET permission count: 0
+Packaged manifest legacy backup: @xml/backup_rules
+Packaged manifest extraction rules: @xml/data_extraction_rules
+Legacy sharedpref exclusions: diary_memories.xml, diary_memories.xml.bak, diary_preferences.xml, diary_preferences.xml.bak
+Cloud sharedpref exclusions: diary_memories.xml, diary_memories.xml.bak, diary_preferences.xml, diary_preferences.xml.bak
+Transfer sharedpref exclusions: diary_memories.xml, diary_memories.xml.bak, diary_preferences.xml, diary_preferences.xml.bak
+This is a manifest/XML inspection only; the OS backup/restore transport was not exercised.
+
+Host JShell check of the built PersianTextKt class with the installed Kotlin stdlib 2.2.10:
+ASCII_TO_PERSIAN_STRING=true
+ASCII_TO_PERSIAN_INT=true
+COMMON_ARABIC_VARIANTS_TRIM_DIACRITIC_LATIN_CASE=true
+BLANK_QUERY=true
+PERSIAN_DATE_SHAPE=true
+SUPPLEMENTARY_ARABIC_MARK_REMOVED=false
+
+Inputs and assertions: A12 -> A۱۲; 906 -> ۹۰۶; "  MIX \u064A\u0650\u0643  " -> "mix یک"; whitespace-only -> empty; Unix epoch in UTC -> Persian digits in yyyy/MM/dd HH:mm shape; "a" + U+10EFC + "b" expected "ab" but the equality check returned false. U+10EFC is represented by the Java surrogate pair \uD803\uDEFC. None of these checks instantiated Android, the ViewModels, or device storage.
+
+OpenCode CLI version:
+opencode v2.4.3
+
+Command: opencode.cmd stats --cost --project . --limit 5 (from the workspace root)
+2026 so far · current project
+
+COST & TOKENS
+  cost                $0.00
+  input               621.6k
+  output              50.1k
+  reasoning           44.3k
+  cache read          11.4m
+  cache write         0
+  cached input        94.8%
+
+These are CLI-reported project aggregates and a displayed estimate, not per-turn values or proof of the provider's actual charge.
